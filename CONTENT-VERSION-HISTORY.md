@@ -1,4 +1,3 @@
-# **CONTENT VERSION HISTORY**
 
 |**Time**   |**Ver**   |**Author**   |**Changes**   |
 |---|---|---|---|
