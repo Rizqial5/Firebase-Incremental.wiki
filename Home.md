@@ -1,1 +1,3 @@
-Welcome to the Firebase-Incremental wiki!
+# Technical Design Document
+
+Firebase Incremental Game
